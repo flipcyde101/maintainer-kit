@@ -1,0 +1,67 @@
+[
+  {
+    "tool": "conflictkit",
+    "repo": "https://github.com/flipcyde101/conflictkit",
+    "commit": "a6a020588079a7b912866b2d589146617db20662"
+  },
+  {
+    "tool": "forksync",
+    "repo": "https://github.com/flipcyde101/forksync",
+    "commit": "9cb165e54fe78c950bee561dcb0eb757ada8d43c"
+  },
+  {
+    "tool": "handoffpack",
+    "repo": "https://github.com/flipcyde101/handoffpack",
+    "commit": "850e8313eed68b1fc3c219edd3bc125e9528f021"
+  },
+  {
+    "tool": "merge-credit-proof",
+    "repo": "https://github.com/flipcyde101/merge-credit-proof",
+    "commit": "865ba32598feed92f66da1dab48b7c2b9526537d"
+  },
+  {
+    "tool": "oss-radar",
+    "repo": "https://github.com/flipcyde101/oss-radar",
+    "commit": "a964ade1ac9597af1ed94a45261d06c77a80defa"
+  },
+  {
+    "tool": "patchretire",
+    "repo": "https://github.com/flipcyde101/patchretire",
+    "commit": "d10228cab7bf2c8803b5d7f342d751bb48dece67"
+  },
+  {
+    "tool": "release-membership",
+    "repo": "https://github.com/flipcyde101/release-membership",
+    "commit": "4f511a5429718cd264127084c901ec6a3bf54f8d"
+  },
+  {
+    "tool": "reprokit",
+    "repo": "https://github.com/flipcyde101/reprokit",
+    "commit": "e81ead4dc3103bfb9cf230062e9b12173a093dbe"
+  },
+  {
+    "tool": "review-coverage-map",
+    "repo": "https://github.com/flipcyde101/review-coverage-map",
+    "commit": "f4f934f28769f7686c2911e3759a0a05d5d06a9e"
+  },
+  {
+    "tool": "review-finding-merge",
+    "repo": "https://github.com/flipcyde101/review-finding-merge",
+    "commit": "37e812c71865a393b3ce25ae3d29f2a7cb5f101a"
+  },
+  {
+    "tool": "review-link-repair",
+    "repo": "https://github.com/flipcyde101/review-link-repair",
+    "commit": "924e7970154b6bf30c3698994d4c8042dce66a31"
+  },
+  {
+    "tool": "review-origin-note",
+    "repo": "https://github.com/flipcyde101/review-origin-note",
+    "commit": "9b2ea398418ea52a679946e09d7ae21339134bd5"
+  },
+  {
+    "tool": "siftqueue",
+    "repo": "https://github.com/flipcyde101/siftqueue",
+    "commit": "f7ccb4e8482b2a2df413438691501463fa08e4bf"
+  }
+]

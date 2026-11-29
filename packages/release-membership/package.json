@@ -1,0 +1,14 @@
+{
+  "name": "release-membership",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Check exact commit ancestry or explicit backport evidence against a release tag.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test \"test/release-membership.test.mjs\""
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,11 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import {evaluateSupersession} from '../src/core.js';
+const base=()=>({schemaVersion:1,local:{revision:'local',patchId:'a',paths:['src/a']},upstream:{revision:'up',patchId:'b',paths:['src/a']},criteria:[{id:'a',description:'fix'},{id:'b',description:'regression'}],evidence:[{criterionId:'a',revision:'up',status:'PASS'},{criterionId:'b',revision:'up',status:'PASS'}]});
+test('full behavior coverage despite different fingerprints',()=>assert.equal(evaluateSupersession(base()).state,'BEHAVIOR_COVERED'));
+test('unrelated revision cannot cover',()=>{const x=base();x.evidence[1].revision='other';assert.equal(evaluateSupersession(x).state,'PARTIAL');});
+test('paths alone',()=>{const x=base();x.evidence=[];assert.equal(evaluateSupersession(x).state,'OVERLAP_ONLY');});
+test('exact patch is separate from coverage',()=>{const x=base();x.upstream.patchId='a';x.evidence=[];const r=evaluateSupersession(x);assert.equal(r.state,'EXACT_PATCH');assert.equal(r.covered.length,0);});
+test('conflicts remain uncovered',()=>{const x=base();x.evidence.push({criterionId:'a',revision:'up',status:'FAIL'});assert.deepEqual(evaluateSupersession(x).uncovered,['a']);});
+test('unknown without overlap',()=>{const x=base();x.evidence=[];x.upstream.paths=[];assert.equal(evaluateSupersession(x).state,'UNKNOWN');});
+test('reject malformed inputs',()=>{for(const change of [x=>x.criteria=[],x=>x.criteria.push(x.criteria[0]),x=>x.local.revision='',x=>x.local.paths=['../bad'],x=>x.evidence[0].criterionId='missing',x=>x.evidence[0].status='bad',x=>x.schemaVersion=2]){const x=base();change(x);assert.throws(()=>evaluateSupersession(x));}});

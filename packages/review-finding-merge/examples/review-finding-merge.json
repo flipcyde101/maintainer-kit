@@ -1,0 +1,40 @@
+{
+  "findings": [
+    {
+      "reviewer": "reviewer-alpha",
+      "revision": "3b89e48",
+      "path": "src/session/token.mjs",
+      "behavior": "Expired session token accepted",
+      "criterion": "auth-expiry",
+      "evidence": "ev-expired-jwt-401",
+      "position": "blocking"
+    },
+    {
+      "reviewer": "reviewer-beta",
+      "revision": "3b89e48",
+      "path": "src\\session\\token.mjs",
+      "behavior": "  expired   session token accepted ",
+      "criterion": "clock-skew-policy",
+      "evidence": "ev-skew-window-note",
+      "position": "non-blocking"
+    },
+    {
+      "reviewer": "reviewer-alpha",
+      "revision": "3b89e48",
+      "path": "src/session/token.mjs",
+      "behavior": "Missing HttpOnly cookie attribute",
+      "criterion": "cookie-hardening",
+      "evidence": "ev-set-cookie-header",
+      "position": "blocking"
+    },
+    {
+      "reviewer": "reviewer-gamma",
+      "revision": "3b89e48",
+      "path": "src/session/token.mjs",
+      "behavior": "Unbounded revocation cache growth",
+      "criterion": "memory-bounds",
+      "evidence": "ev-revocation-bench",
+      "position": "advisory"
+    }
+  ]
+}

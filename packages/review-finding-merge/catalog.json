@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "review-finding-merge",
+      "name": "Review Finding Merge",
+      "lane": "W1",
+      "type": "workflow",
+      "input": "{findings:[{reviewer,revision,path,behavior,criterion,evidence,position}]}",
+      "output": "Merge exact normalized behavior keys on one revision and preserve all attributed evidence and dissent.",
+      "accept": "Two reviewers with the same behavior merge. Two other findings against the same file stay distinct.",
+      "reuse": "Review Context and known evidence IDs"
+    }
+  ]
+}

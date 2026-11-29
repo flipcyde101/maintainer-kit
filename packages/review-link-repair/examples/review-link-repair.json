@@ -1,0 +1,20 @@
+{
+  "anchors": [
+    {
+      "path": "src/auth/session.mjs",
+      "oldLine": 2,
+      "excerpt": "export function verifySession(token) {\n  return Boolean(token && token.length > 8);\n}"
+    },
+    {
+      "path": "src/auth/session.mjs",
+      "oldLine": 12,
+      "excerpt": "if (!token) return null;"
+    }
+  ],
+  "files": [
+    {
+      "path": "src/auth/session.mjs",
+      "text": "import { isExpired } from './clock.mjs';\n\nexport function parseHeader(raw) {\n  if (!raw) return null;\n  return raw.trim();\n}\n\nexport function verifySession(token) {\n  return Boolean(token && token.length > 8);\n}\n\nexport function getSubject(token) {\n  if (!token) return null;\n  return token.slice(0, 8);\n}\n\nexport function getIssuer(token) {\n  if (!token) return null;\n  return 'local';\n}\n"
+    }
+  ]
+}

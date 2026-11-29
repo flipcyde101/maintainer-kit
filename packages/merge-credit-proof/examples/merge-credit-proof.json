@@ -1,0 +1,12 @@
+{
+  "author": "example-contributor",
+  "original": 101,
+  "prs": [
+    { "number": 101, "disposition": "superseded", "supersededBy": 108 },
+    { "number": 108, "disposition": "merged" }
+  ],
+  "commits": [
+    { "sha": "aaa1111", "pr": 101, "author": "example-contributor" },
+    { "sha": "bbb2222", "pr": 108, "author": "example-maintainer", "coAuthors": ["Example-Contributor"] }
+  ]
+}

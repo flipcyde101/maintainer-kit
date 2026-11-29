@@ -1,0 +1,9 @@
+[
+  {
+    "id": "release-membership",
+    "rank": 9,
+    "bottleneck": "Check exact commit ancestry or explicit backport evidence against a release tag.",
+    "overlap": "Standalone local evidence checker.",
+    "contract": "Check exact commit ancestry or explicit backport evidence against a release tag."
+  }
+]

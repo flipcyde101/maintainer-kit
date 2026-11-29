@@ -1,0 +1,11 @@
+{
+  "accounts": [
+    { "login": "example-owner", "role": "owner" },
+    { "login": "example-member", "role": "member" }
+  ],
+  "comments": [
+    { "id": "c1", "author": "example-owner", "signals": ["conductor-generated"] },
+    { "id": "c2", "author": "example-owner" },
+    { "id": "c3", "author": "example-member", "signals": ["human-authored"] }
+  ]
+}

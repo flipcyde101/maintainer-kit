@@ -1,0 +1,12 @@
+{
+  "release_tag": { "name": "v1.4.0", "commit": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb" },
+  "fix": { "commit": "cccccccccccccccccccccccccccccccccccccccc" },
+  "commits": [
+    { "id": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa", "parents": [] },
+    { "id": "bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb", "parents": ["aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa"] },
+    { "id": "cccccccccccccccccccccccccccccccccccccccc", "parents": ["bbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbbb"] },
+    { "id": "dddddddddddddddddddddddddddddddddddddddd", "parents": ["cccccccccccccccccccccccccccccccccccccccc"] }
+  ],
+  "history": { "complete": true, "shallow": [] },
+  "backports": []
+}

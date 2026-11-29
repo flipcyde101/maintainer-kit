@@ -1,0 +1,40 @@
+{
+  "behaviors": [
+    "install",
+    "upgrade",
+    "rollback",
+    "uninstall"
+  ],
+  "reviews": [
+    {
+      "reviewer": "reviewer-alpha",
+      "behavior": "install",
+      "evidence": "ev-install-log-01",
+      "verdict": "pass"
+    },
+    {
+      "reviewer": "reviewer-beta",
+      "behavior": "install",
+      "evidence": "ev-install-check-02",
+      "verdict": "pass"
+    },
+    {
+      "reviewer": "reviewer-alpha",
+      "behavior": "upgrade",
+      "evidence": "ev-upgrade-diff-01",
+      "verdict": "pass"
+    },
+    {
+      "reviewer": "reviewer-beta",
+      "behavior": "upgrade",
+      "evidence": "ev-upgrade-migration-02",
+      "verdict": "fail"
+    },
+    {
+      "reviewer": "reviewer-gamma",
+      "behavior": "uninstall",
+      "evidence": null,
+      "verdict": "pass"
+    }
+  ]
+}

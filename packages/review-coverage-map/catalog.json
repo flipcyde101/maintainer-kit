@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "review-coverage-map",
+      "name": "Review Coverage Map",
+      "lane": "W4",
+      "type": "workflow",
+      "input": "{behaviors:[string],reviews:[{reviewer,behavior,evidence,verdict}]}",
+      "output": "List scoped behavioral coverage and missing evidence without inferring coverage from extra reviewers.",
+      "accept": "Two reviewers covering install do not clear missing rollback. Contradictory judgments stay visible.",
+      "reuse": "EvidenceFit behavior receipts"
+    }
+  ]
+}

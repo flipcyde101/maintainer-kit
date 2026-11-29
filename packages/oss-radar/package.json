@@ -1,0 +1,17 @@
+{
+  "name": "@drod915/oss-radar",
+  "version": "0.1.0",
+  "description": "Strictly read-only GitHub PR and issue triage digest and github-work-register.md preview generator.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.20.0"
+  },
+  "bin": {
+    "oss-radar": "./bin/oss-radar.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "private": true
+}

@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "review-link-repair",
+      "name": "Review Link Repair",
+      "lane": "W2",
+      "type": "workflow",
+      "input": "{anchors:[{path,oldLine,excerpt}],files:[{path,text}]}",
+      "output": "Find exact bounded excerpt locations and preserve source anchor; report duplicates as ambiguous.",
+      "accept": "A moved unique excerpt gets a new line. A duplicate yields two candidates, never auto-selection.",
+      "reuse": "Review Context anchored excerpts"
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "handle": "flipcyde101",
+  "watchedPrs": [
+    { "repo": "michael-denyer/pstack-claude", "number": 484 },
+    { "repo": "vercel-labs/agent-browser", "number": 2699 },
+    { "repo": "abhi478jeetur-rgb/env-saaf", "number": 183 }
+  ],
+  "watchedIssues": [
+    { "repo": "hashgraph-online/awesome-ai-plugins", "numbers": [65, 426, 594] }
+  ]
+}

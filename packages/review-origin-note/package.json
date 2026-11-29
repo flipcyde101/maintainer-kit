@@ -1,0 +1,14 @@
+{
+  "name": "review-origin-note",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Report account role and explicit authorship signals separately for supplied review comments.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test \"test/review-origin-note.test.mjs\""
+  },
+  "license": "MIT"
+}

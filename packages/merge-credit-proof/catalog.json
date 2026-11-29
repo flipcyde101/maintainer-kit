@@ -1,0 +1,9 @@
+[
+  {
+    "id": "merge-credit-proof",
+    "rank": 5,
+    "bottleneck": "Check recorded merge disposition and author or co-author credit on a replacement PR.",
+    "overlap": "Standalone local evidence checker.",
+    "contract": "Check recorded merge disposition and author or co-author credit on a replacement PR."
+  }
+]

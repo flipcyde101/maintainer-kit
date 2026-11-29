@@ -1,0 +1,14 @@
+{
+  "name": "merge-credit-proof",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Check recorded merge disposition and author or co-author credit on a replacement PR.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "test": "node --test \"test/merge-credit-proof.test.mjs\""
+  },
+  "license": "MIT"
+}

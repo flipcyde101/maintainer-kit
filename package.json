@@ -1,0 +1,22 @@
+{
+  "name": "maintainer-kit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local CLI tools for open-source contributors and maintainers: merge conflicts, fork sync, handoffs, repro evidence, merge credit and review findings.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "maintainer-kit": "./bin/maintainer-kit.mjs"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "workspaces": [
+    "packages/*"
+  ],
+  "scripts": {
+    "build": "node -e \"console.log('nothing to build')\"",
+    "test": "npm test --workspaces --if-present",
+    "list": "node bin/maintainer-kit.mjs --list"
+  }
+}

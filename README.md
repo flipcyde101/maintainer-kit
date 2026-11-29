@@ -40,7 +40,7 @@ These have their own repositories:
 
 ## Layout and tests
 
-Each tool lives in `packages/<tool>` with its own README and tests. `npm test` runs all of them (104 tests). CI runs the build and tests on Ubuntu and Windows.
+Each tool lives in `packages/<tool>` with its own README and tests. `npm test` runs all of them (115 tests). CI runs the build and tests on Ubuntu and Windows.
 
 The tools were developed in separate repositories, which keep their full history. `SOURCES.json` lists the exact commit each package was imported from.
 

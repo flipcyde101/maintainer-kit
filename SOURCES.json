@@ -47,7 +47,13 @@
   {
     "tool": "review-finding-merge",
     "repo": "https://github.com/flipcyde101/review-finding-merge",
-    "commit": "37e812c71865a393b3ce25ae3d29f2a7cb5f101a"
+    "commit": "37e812c71865a393b3ce25ae3d29f2a7cb5f101a",
+    "factory": {
+      "monorepo": "dev-toolkit-expansion-60",
+      "branch": "work/factory-review-evidence-20261128",
+      "commit": "b2a5241de735af9f9540b09f3c8d5dd93da079e7",
+      "note": "local monorepo branch; not on GitHub"
+    }
   },
   {
     "tool": "review-link-repair",
